@@ -1,2 +1,2 @@
 /* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
-LabAudioManifest({"lesson": "edge:cs/list-processing", "voice": "edge zh-CN-XiaoxiaoNeural", "zh": "9f8b7856"});
+LabAudioManifest({"lesson": "edge:cs/list-processing", "voice": "edge zh-CN-XiaoxiaoNeural", "zh": "0fad4317 166e5fc1 446d218a 66476abf 6a34bfe4 74d78b3d 788d477f 8b733e95 8bd04813 8d38af29 8dc04c45 8e3cc44a 934af5c3 9a8c5299 9eb6263a 9f8b7856 a8050b64 ada74b85 c84cb33d c8a60f62 d2d461aa d6f43839 d7758092 ee1fdf2e f3514cfc fda4182a"});
